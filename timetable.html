@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>時間割 | LBEEP for Students</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="LBEEP for Students トップへ">LBEEP for Students</a>
+    <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" aria-label="主要ナビゲーション">
+      <a href="index.html">TOP</a>
+      <a href="about.html">LBEEPとは</a>
+      <a href="classes.html">必修授業</a>
+      <a href="timetable.html">時間割</a>
+      <a href="compare.html">比較</a>
+      <a href="career.html">就活</a>
+      <a href="exam.html">入試</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="timetable" class="section timetable">
+      <div class="section-heading">
+        <p class="eyebrow">Timetable</p>
+        <h2>LBEEP生の時間割</h2>
+        <p>実際の履修例をもとに、LBEEP生がどのように経済・法律・実践型授業を組み合わせて学んでいるのかを紹介します。学期ごとの時間割を見ると、1年次の導入演習から、2年次の法律・経済専門科目、3年次以降のゼミや産学官連携演習へと学びが深まっていく流れがわかります。</p>
+      </div>
+      <div class="timetable-shell">
+        <div class="timetable-tabs" role="tablist" aria-label="学期を選択"></div>
+        <div class="timetable-summary">
+          <p id="timetable-term-note"></p>
+          <p class="note caution">時間割は一例です。年度・履修状況・開講科目によって変わる可能性があります。すべてのLBEEP生が同じ時間割になるわけではありません。</p>
+        </div>
+        <div class="timetable-legend" aria-label="分類の凡例">
+          <span class="legend-item legend-required">LBEEP必修</span>
+          <span class="legend-item legend-law">法律・政治</span>
+          <span class="legend-item legend-econ">経済・経営</span>
+          <span class="legend-item legend-general">教養・語学</span>
+          <span class="legend-item legend-seminar">ゼミ</span>
+        </div>
+        <p class="scroll-hint">横にスクロールできます</p>
+        <div class="timetable-scroll">
+          <div id="timetable-grid" class="timetable-grid" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="real" class="section real">
+      <div class="section-heading">
+        <p class="eyebrow">Student Life</p>
+        <h2>LBEEP生のリアル</h2>
+        <p>授業、課題、アルバイト、サークル、就活準備。実際の学生生活はきれいに割り切れないので、「こんな感じで両立している」という温度感で見てください。</p>
+      </div>
+      <div class="card-grid three">
+        <article class="info-card"><h3>1年生</h3><p>導入演習や課題発見の授業で、大学での学び方に慣れていく時期。発表やグループワークに最初は緊張するが、友達もできやすい。</p></article>
+        <article class="info-card"><h3>2年生</h3><p>経済学・法学・政治学の専門科目が増え、自分がどの分野に興味があるのか見えてくる時期。法律を多く取る人もいれば、経済やデータサイエンスに広げる人もいる。</p></article>
+        <article class="info-card"><h3>3年生</h3><p>ゼミ、産学官連携演習、就活、留学準備などが重なる時期。忙しいが、自分のテーマが一気に形になってくる。</p></article>
+        <article class="info-card"><h3>4年生</h3><p>卒論や進路選択を通じて、自分が何を学んできたのかを言語化する時期。</p></article>
+      </div>
+      <div class="aruaru-panel">
+        <div>
+          <p class="eyebrow">LBEEPあるある</p>
+          <h3>入ってみると、だいたいこういう場面があります</h3>
+        </div>
+        <ul class="aruaru-list">
+          <li>発表の機会が多くて、最初はちょっと焦る</li>
+          <li>少人数だから先生との距離が近い</li>
+          <li>グループワークで友達ができやすい</li>
+          <li>経済も法律もやるので履修は少し悩む</li>
+          <li>「LBEEPって何？」と聞かれがち</li>
+          <li>法律に行く人もいれば、データサイエンスに行く人もいる</li>
+          <li>企業の人に発表する機会があって、普通に緊張する</li>
+          <li>でも、その分かなり成長する</li>
+        </ul>
+      </div>
+      <div class="week-panel">
+        <h3>週間スケジュール例</h3>
+        <div class="week-grid">
+          <div><strong>月</strong><p>午前は講義、午後は図書館で課題整理。</p></div>
+          <div><strong>火</strong><p>演習で発表。夜はアルバイト。</p></div>
+          <div><strong>水</strong><p>空き時間に友人とグループワーク。</p></div>
+          <div><strong>木</strong><p>政策・法律系の授業とサークル。</p></div>
+          <div><strong>金</strong><p>ゼミ準備と就活イベントの情報収集。</p></div>
+          <div><strong>土日</strong><p>休みつつ、レポートや企業研究を進める。</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>LBEEP for Students</strong>
+    <p>このサイトは、LBEEPの魅力を学生目線で伝えるための受験生向け情報サイトです。</p>
+    <p>正確な制度・入試情報は必ず横浜国立大学公式サイトをご確認ください。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1451,6 +1451,72 @@ details[open] summary {
   background: linear-gradient(135deg, #075985, #0288D1);
 }
 
+.portal,
+.next-guide {
+  background: #FFFFFF;
+}
+
+.route-grid,
+.recommend-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+}
+
+.route-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.recommend-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.route-card {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26px;
+  border: 1px solid rgba(79, 195, 247, 0.24);
+  border-radius: 24px;
+  background: linear-gradient(145deg, #FFFFFF, var(--sky-soft));
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.route-card:hover,
+.recommend-grid .info-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 183, 77, 0.5);
+  box-shadow: var(--shadow);
+}
+
+.route-card span {
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: var(--orange-strong);
+  background: var(--orange-soft);
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.route-card h3 {
+  margin: 24px 0 10px;
+  color: #0F3A5C;
+  font-size: 1.35rem;
+}
+
+.route-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+body:not(:has(.portal)) main > section:first-child {
+  padding-top: 132px;
+}
+
 .timetable {
   background: linear-gradient(180deg, #FFFFFF, var(--sky-soft));
 }
@@ -1699,7 +1765,9 @@ details[open] summary {
   .fit-check,
   .aruaru-panel,
   .one-message,
-  .calendar-card {
+  .calendar-card,
+  .route-grid,
+  .recommend-grid {
     grid-template-columns: 1fr;
   }
 
