@@ -395,15 +395,19 @@ a {
 }
 
 .card-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 34px;
   margin-bottom: 18px;
-  border-radius: 8px;
-  color: var(--navy);
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: var(--blue-strong);
   background: var(--blue);
+  font-size: 0.86rem;
   font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .class-card {
@@ -1182,12 +1186,20 @@ details {
 }
 
 .card-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 16px;
-  color: #FFFFFF;
-  background: linear-gradient(135deg, var(--sky), var(--blue-strong));
-  box-shadow: 0 10px 22px rgba(2, 136, 209, 0.16);
+  width: fit-content;
+  min-width: 0;
+  height: auto;
+  border: 1px solid rgba(79, 195, 247, 0.34);
+  border-radius: 999px;
+  color: var(--blue-strong);
+  background: var(--blue);
+  box-shadow: 0 8px 18px rgba(2, 136, 209, 0.06);
+}
+
+.partner-card .card-icon {
+  color: var(--orange-strong);
+  border-color: rgba(255, 183, 77, 0.42);
+  background: var(--orange-soft);
 }
 
 .info-card h3,
