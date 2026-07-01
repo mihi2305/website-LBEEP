@@ -1,6 +1,6 @@
-# LBEEP for Students
+# website-LBEEP
 
-横浜国立大学経済学部 LBEEP の受験生向け1ページLPです。
+横浜国立大学経済学部 LBEEP の受験生向け1ページLP「LBEEP for Students」です。
 
 ## Files
 
