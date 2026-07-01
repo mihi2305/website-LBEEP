@@ -898,6 +898,547 @@ details p {
   margin: 6px 0;
 }
 
+/* Bright student-facing refresh */
+:root {
+  --navy: #075985;
+  --blue: #EAF8FF;
+  --blue-strong: #0288D1;
+  --sky: #4FC3F7;
+  --sky-soft: #F5FBFF;
+  --orange: #FFB74D;
+  --orange-strong: #F57C00;
+  --orange-soft: #FFF3E0;
+  --green: #EAF8FF;
+  --green-strong: #0288D1;
+  --ink: #1F2937;
+  --muted: #64748B;
+  --line: #CDEFFF;
+  --paper: #FFFFFF;
+  --soft: #F7FAFC;
+  --shadow: 0 24px 60px rgba(2, 136, 209, 0.14);
+  --shadow-soft: 0 14px 34px rgba(2, 136, 209, 0.1);
+}
+
+body {
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 5%, rgba(255, 183, 77, 0.16), transparent 24rem),
+    radial-gradient(circle at 95% 0%, rgba(79, 195, 247, 0.2), transparent 30rem),
+    var(--paper);
+}
+
+.site-header {
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(79, 195, 247, 0.34);
+  box-shadow: 0 10px 30px rgba(2, 136, 209, 0.08);
+}
+
+.brand {
+  color: var(--blue-strong);
+}
+
+.brand::after {
+  color: var(--orange-strong);
+  background: var(--orange-soft);
+}
+
+.site-nav a {
+  position: relative;
+  border-bottom: 0;
+}
+
+.site-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 3px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sky), var(--orange));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--blue-strong);
+}
+
+.site-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.menu-toggle {
+  border-color: rgba(79, 195, 247, 0.5);
+  border-radius: 16px;
+  background: var(--blue);
+}
+
+.menu-toggle span {
+  background: var(--blue-strong);
+}
+
+.section {
+  padding-top: 116px;
+  padding-bottom: 116px;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 18%, rgba(255, 183, 77, 0.24), transparent 13rem),
+    radial-gradient(circle at 20% 28%, rgba(255, 255, 255, 0.96), transparent 18rem),
+    linear-gradient(135deg, #EAF8FF 0%, #FFFFFF 48%, #FFF3E0 100%);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+.hero::before {
+  width: 170px;
+  height: 170px;
+  right: 8vw;
+  top: 118px;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(79, 195, 247, 0.22);
+}
+
+.hero::after {
+  width: 72px;
+  height: 72px;
+  left: 6vw;
+  bottom: 82px;
+  background: rgba(255, 183, 77, 0.22);
+}
+
+.hero-copy,
+.hero-visual {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  color: #0F3A5C;
+  text-wrap: balance;
+}
+
+.hero h1::after {
+  content: "";
+  display: block;
+  width: 96px;
+  height: 8px;
+  margin-top: 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sky), var(--orange));
+}
+
+.lead {
+  color: #41546A;
+  line-height: 1.9;
+}
+
+.eyebrow {
+  color: var(--orange-strong);
+}
+
+.section-heading h2,
+.section-heading.compact h3 {
+  color: #0F3A5C;
+}
+
+.section-heading h2::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 5px;
+  margin: 18px auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--sky), var(--orange));
+}
+
+.section-heading p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.hashtag-row span,
+.fit-cards span,
+.term,
+.tags span,
+.aruaru-list li {
+  border-radius: 999px;
+  border-color: rgba(79, 195, 247, 0.34);
+  color: var(--blue-strong);
+  background: var(--blue);
+  box-shadow: 0 8px 18px rgba(2, 136, 209, 0.06);
+}
+
+.hashtag-row span:nth-child(even),
+.tags span:nth-child(even),
+.aruaru-list li:nth-child(odd),
+.memo-list dt:nth-of-type(even) {
+  color: var(--orange-strong);
+  background: var(--orange-soft);
+  border-color: rgba(255, 183, 77, 0.42);
+}
+
+.button {
+  min-height: 52px;
+  border-radius: 999px;
+  padding: 0 26px;
+  box-shadow: 0 12px 26px rgba(2, 136, 209, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.button.primary {
+  background: linear-gradient(135deg, var(--sky), var(--blue-strong));
+  box-shadow: 0 16px 34px rgba(2, 136, 209, 0.28);
+}
+
+.button.primary:hover {
+  background: linear-gradient(135deg, var(--blue-strong), #0277BD);
+  box-shadow: 0 20px 42px rgba(2, 136, 209, 0.34);
+}
+
+.button.secondary {
+  color: var(--orange-strong);
+  border: 2px solid rgba(245, 124, 0, 0.42);
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.button.secondary:hover {
+  color: var(--orange-strong);
+  background: var(--orange-soft);
+  box-shadow: 0 16px 32px rgba(245, 124, 0, 0.14);
+}
+
+.info-card,
+.class-card,
+.schedule-card,
+.visual-card,
+.one-message,
+.feature-panel,
+.graduate-box,
+.calendar-card,
+.qa-panel,
+.qa-grid article,
+.fit-intro,
+.fit-cards article,
+.aruaru-panel,
+.table-wrap,
+details {
+  border-color: rgba(79, 195, 247, 0.24);
+  border-radius: 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+.info-card,
+.class-card,
+.schedule-card,
+.visual-card,
+.fit-cards article,
+.qa-grid article,
+details {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.info-card:hover,
+.class-card:hover,
+.schedule-card:hover,
+.visual-card:hover,
+.fit-cards article:hover,
+.qa-grid article:hover {
+  transform: translateY(-4px);
+  border-color: rgba(79, 195, 247, 0.48);
+  box-shadow: var(--shadow);
+}
+
+.visual-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+}
+
+.visual-card.large {
+  background: linear-gradient(145deg, #FFFFFF, #EAF8FF);
+}
+
+.visual-card.large::before {
+  background: var(--orange);
+  box-shadow: 18px 0 0 var(--sky);
+}
+
+.visual-card.green,
+.feature-panel,
+.one-message,
+.career-note {
+  background: linear-gradient(145deg, #FFFFFF, var(--blue));
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, var(--sky), var(--blue-strong));
+  box-shadow: 0 10px 22px rgba(2, 136, 209, 0.16);
+}
+
+.info-card h3,
+.class-card h3,
+.schedule-card h3,
+.week-panel h3,
+.qa-grid h4,
+.graduate-box h3,
+.calendar-card h3 {
+  color: #0F3A5C;
+}
+
+.class-card::before {
+  color: #FFFFFF;
+  background: linear-gradient(135deg, var(--orange), var(--orange-strong));
+}
+
+.one-line {
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--blue), #FFFFFF);
+  box-shadow: inset 5px 0 0 var(--sky);
+}
+
+dl,
+.memo-list {
+  border-radius: 18px;
+  background: var(--sky-soft);
+}
+
+.memo-list dt {
+  color: var(--blue-strong);
+  background: var(--blue);
+}
+
+blockquote {
+  position: relative;
+  border-radius: 20px;
+  background: var(--blue);
+  box-shadow: inset 5px 0 0 var(--sky);
+}
+
+blockquote::before {
+  content: "";
+  position: absolute;
+  left: 28px;
+  top: -10px;
+  width: 20px;
+  height: 20px;
+  background: var(--blue);
+  transform: rotate(45deg);
+}
+
+.highlight-box {
+  border-color: rgba(255, 183, 77, 0.5);
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--orange-soft), #FFFFFF 65%, var(--blue));
+}
+
+.highlight-box strong,
+.one-message span {
+  color: var(--orange-strong);
+}
+
+.caution {
+  border-color: rgba(255, 183, 77, 0.5);
+  border-radius: 18px;
+  background: var(--orange-soft);
+  color: #8A4B08;
+}
+
+.about,
+.classes,
+.real,
+.exam {
+  background: #FFFFFF;
+}
+
+.network,
+.years,
+.career {
+  background: linear-gradient(180deg, var(--sky-soft), var(--blue));
+}
+
+.compare {
+  background: linear-gradient(180deg, #FFFFFF, var(--orange-soft));
+}
+
+.faq {
+  background: linear-gradient(180deg, var(--sky-soft), #FFFFFF);
+}
+
+.fit-intro {
+  background: linear-gradient(145deg, #FFFFFF, var(--blue));
+}
+
+.fit-cards .fit-highlight {
+  border-color: rgba(255, 183, 77, 0.42);
+  background: linear-gradient(145deg, #FFFFFF, var(--orange-soft));
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+thead th {
+  color: #FFFFFF;
+  background: var(--blue-strong);
+}
+
+tbody td:first-of-type {
+  background: var(--blue);
+  color: #20465D;
+  font-weight: 700;
+}
+
+tbody th {
+  color: #0F3A5C;
+  background: #FFFFFF;
+}
+
+th,
+td {
+  border-bottom-color: rgba(79, 195, 247, 0.18);
+}
+
+.timeline {
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 36px;
+  top: 12px;
+  bottom: 12px;
+  width: 4px;
+  border-radius: 999px;
+  background: rgba(79, 195, 247, 0.38);
+}
+
+.timeline article {
+  position: relative;
+  padding: 26px 26px 26px 74px;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.timeline article::before {
+  content: counter(year-step);
+  counter-increment: year-step;
+  position: absolute;
+  left: 18px;
+  top: 28px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, var(--sky), var(--blue-strong));
+  font-weight: 800;
+  box-shadow: 0 10px 20px rgba(2, 136, 209, 0.18);
+}
+
+.timeline {
+  counter-reset: year-step;
+}
+
+.timeline span {
+  display: inline-flex;
+  width: fit-content;
+  padding: 5px 12px;
+  border-radius: 999px;
+  color: var(--orange-strong);
+  background: var(--orange-soft);
+}
+
+.week-panel {
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--blue-strong), var(--sky));
+  box-shadow: var(--shadow);
+}
+
+.week-grid div {
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.aruaru-panel {
+  background: linear-gradient(145deg, #FFFFFF, var(--blue));
+}
+
+.aruaru-list li {
+  border-radius: 18px;
+}
+
+.tags span {
+  padding: 8px 12px;
+}
+
+.qa-panel,
+.graduate-box {
+  background: linear-gradient(145deg, #FFFFFF, var(--sky-soft));
+}
+
+.calendar-card {
+  background: linear-gradient(145deg, #FFFFFF, var(--blue));
+}
+
+.calendar-grid span {
+  color: var(--blue-strong);
+  background: #FFFFFF;
+  border: 1px solid rgba(79, 195, 247, 0.34);
+}
+
+.calendar-grid strong {
+  color: #0F3A5C;
+  background: var(--blue);
+}
+
+details {
+  background: #FFFFFF;
+}
+
+summary {
+  color: #0F3A5C;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+summary:hover {
+  background: var(--sky-soft);
+  color: var(--blue-strong);
+}
+
+summary::after {
+  color: var(--sky);
+}
+
+details[open] {
+  background: var(--blue);
+}
+
+details[open] summary {
+  background: #FFFFFF;
+}
+
+.site-footer {
+  background: linear-gradient(135deg, #075985, #0288D1);
+}
+
 @media (max-width: 980px) {
   .hero,
   .class-grid,
